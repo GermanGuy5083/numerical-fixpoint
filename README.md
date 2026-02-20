@@ -5,3 +5,5 @@ A minimal architectural framework that enforces reproducible numerical states vi
 
 This repository implements a state-based approach to computational reproducibility.
 Numerical results are treated as immutable artifact states rather than transient executions.
+
+git clone <repo-url>
